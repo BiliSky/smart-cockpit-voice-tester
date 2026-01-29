@@ -1,0 +1,31 @@
+# GUI Framework
+PyQt6>=6.6.0
+
+# OCR
+paddleocr>=2.7.0
+paddlepaddle>=2.5.0
+
+# TTS (Default: pyttsx3 - lightweight)
+pyttsx3>=2.90
+
+# TTS (Optional: Coqui XTTS - high quality, requires ~2GB download)
+# Uncomment the line below to use XTTS instead of pyttsx3
+# TTS>=0.22.0
+
+# Audio Playback
+pygame>=2.5.0
+sounddevice>=0.4.6
+
+# Database
+sqlalchemy>=2.0.0
+
+# Validation
+pydantic>=2.5.0
+
+# Image Processing
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Testing
+pytest>=7.4.0
+pytest-qt>=4.2.0

@@ -1,0 +1,36 @@
+{
+  "vehicles": [
+    {
+      "id": "vehicle_a",
+      "name": "车型 A",
+      "screens": {
+        "center": {
+          "adb_serial": "192.168.1.10:5555",
+          "display_id": 0,
+          "description": "中控屏幕"
+        },
+        "passenger": {
+          "adb_serial": "192.168.1.10:5555",
+          "display_id": 1,
+          "description": "副驾屏幕"
+        }
+      }
+    },
+    {
+      "id": "vehicle_b",
+      "name": "车型 B",
+      "screens": {
+        "center": {
+          "adb_serial": "192.168.1.11:5555",
+          "display_id": 0,
+          "description": "中控屏幕"
+        },
+        "passenger": {
+          "adb_serial": "192.168.1.11:5555",
+          "display_id": 1,
+          "description": "副驾屏幕"
+        }
+      }
+    }
+  ]
+}
